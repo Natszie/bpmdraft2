@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ebSixOne — Business Process Management Solutions</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="intro-mode theme-corporate">
+  <!-- Intro Gate (blocks scroll + clicks until intro ends) -->
+  <div class="intro-gate" aria-hidden="true"></div>
+
+  <header class="main-header" id="mainHeader">
+    <div class="container-fluid">
+      <nav class="navbar">
+        <a class="brand" href="#home" aria-label="ebSixOne Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">ebSixOne</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#about">ABOUT US</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#methods">METHODS</a></li>
+          <li><a href="#gallery">GALLERY</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero hero--video" id="home">
+    <div class="hero-bg">
+      <!-- Main intro video (no controls, autoplay, no loop) -->
+      <video class="hero-video hero-video-main" id="heroVideoMain" autoplay muted playsinline preload="auto">
+        <source src="assets/video/hero-header.mp4" type="video/mp4">
+      </video>
+
+      <!-- Heartbeat loop video -->
+      <video class="hero-video hero-video-heartbeat" id="heroVideoHeartbeat" muted playsinline preload="auto">
+        <source src="assets/video/heartbeat-loop.mp4" type="video/mp4">
+      </video>
+
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-content" id="heroContent">
+        <div class="hero-kicker">Business Process Management</div>
+
+        <h1 class="hero-title">
+          The enterprise heartbeat<br/>
+          for scalable operations.
+        </h1>
+
+        <p class="hero-description">
+          BPM is not a choice—it’s a necessity. Whether you grow wheat, make doughnuts, bake pizza,
+          drill for oil, produce chemicals, build jet planes, or run financial transactions in millions.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary scroll-to-content" href="#about">Learn More</a>
+          <a class="btn btn-secondary" href="#contact">Talk to Us</a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Key highlights">
+          <div class="metric">
+            <div class="metric-value">6</div>
+            <div class="metric-label">Core Domains</div>
+          </div>
+          <div class="metric">
+            <div class="metric-value">1</div>
+            <div class="metric-label">Single Page View</div>
+          </div>
+          <div class="metric">
+            <div class="metric-value">BPM</div>
+            <div class="metric-label">Business DNA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="scroll-indicator" type="button" aria-label="Scroll down to explore">
+      <span class="scroll-text">Scroll down</span>
+      <span class="scroll-arrow" aria-hidden="true">↓</span>
+    </button>
+  </section>
+
+  <!-- ABOUT (your bpm-intro idea, refined) -->
+  <section class="about about--bpm" id="about">
+    <div class="about-bg" aria-hidden="true"></div>
+    <div class="about-overlay" aria-hidden="true"></div>
+
+    <div class="container about-grid">
+      <aside class="glass-card about-left">
+        <h2 class="about-brand">ebSixOne<span class="tm">™</span></h2>
+        <p class="about-lead">
+          A BPM system based on Six enterprise-wide core functions—with built-in analytics and simple infrastructure.
+        </p>
+
+        <ul class="about-bullets">
+          <li><strong>e</strong> = Enterprise (covering the entire business)</li>
+          <li><strong>b</strong> = Business basics and strategic goals</li>
+          <li><strong>Six</strong> = Six domains / functional areas (jobs)</li>
+          <li><strong>One</strong> = Single page — all appearing on one page</li>
+        </ul>
+
+        <p class="about-note">
+          Innovative Business Process Management (BPM) system is built with the rules of nature,
+          as nature does not change its rules.
+        </p>
+      </aside>
+
+      <div class="glass-card about-right">
+        <h3>Business Process Management (BPM)</h3>
+        <p>
+          Grounded in nature’s rules, history, and logic—providing a strong foundation for the new era of technology.
+        </p>
+
+        <div class="about-actions">
+          <a class="btn btn-ghost" href="#services">Explore Services</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-strip" aria-label="Tagline">
+      <div class="container">
+        <p class="about-strip-text">
+          BPM system to support your business needs of today, tomorrow and the future.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (clean, professional) -->
+  <section class="section section--light" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p>Lorem Ipsum.</p>
+      </div>
+
+      <div class="cards-3">
+        <article class="card">
+          <h3>Process Discovery</h3>
+          <p>Lorem Ipsum.</p>
+        </article>
+        <article class="card">
+          <h3>Design & Governance</h3>
+          <p>Lorem Ipsum.</p>
+        </article>
+        <article class="card">
+          <h3>Automation Enablement</h3>
+          <p>Lorem Ipsum.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHODS (simple timeline) -->
+  <section class="section section--dark" id="methods">
+    <div class="container">
+      <div class="section-head section-head--dark">
+        <h2>What ebSixOne Can Do For You</h2>
+        <p>Video Here</p>
+      </div>
+
+      <ol class="timeline">
+        <li><strong>Assess</strong><span>Lorem Ipsum.</span></li>
+        <li><strong>Design</strong><span>Lorem Ipsum.</span></li>
+        <li><strong>Build</strong><span>Lorem Ipsum.</span></li>
+        <li><strong>Run</strong><span>Lorem Ipsum.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--light" id="contact">
+    <div class="container">
+      <div class="cta-banner">
+        <div>
+          <h2>Ready to build your BPM foundation?</h2>
+          <p>Lorem Ipsum.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:sample@business.com">Email Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="container footer-mini">
+      <p>© 2026 ebSixOne. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
